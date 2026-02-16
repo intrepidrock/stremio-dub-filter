@@ -1,0 +1,21 @@
+{
+  "name": "stremio-dubbed-anime-filter",
+  "version": "1.0.0",
+  "description": "Stremio add-on that prioritizes dubbed anime torrents and notifies when no dubs are available",
+  "main": "addon.js",
+  "scripts": {
+    "start": "node addon.js"
+  },
+  "keywords": [
+    "stremio",
+    "addon",
+    "anime",
+    "dubbed",
+    "filter"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "stremio-addon-sdk": "^1.6.10"
+  }
+}
